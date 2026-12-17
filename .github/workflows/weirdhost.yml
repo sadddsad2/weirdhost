@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '41 21 * * *'  # 北京凌晨 05:41
-    - cron: '27 11 * * *'  # 北京晚间 19:27
+    - cron: '41 14 * * *'  # 北京晚间 22:41
 
 jobs:
   renew:
