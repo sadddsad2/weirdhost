@@ -2,7 +2,7 @@ name: Weirdhost Auto Renew
 on:
   workflow_dispatch:
   schedule:
-    - cron: '28 22 * * *'  # 北京凌晨 06:28
+    - cron: '14 20 * * *'  # 北京凌晨 04:14
     - cron: '26 11 * * *'  # 北京晚间 19:26
 
 jobs:
